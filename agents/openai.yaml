@@ -1,0 +1,4 @@
+interface:
+  display_name: "Neil Quentin"
+  short_description: "Pulp-print poster reconstruction from photos"
+  default_prompt: "Use $neil-quentin to rebuild this photo as a 2:3 pulp-print poster with a flat high-chroma field, a gold condensed title, hard subject edges, and aged paper grain."
