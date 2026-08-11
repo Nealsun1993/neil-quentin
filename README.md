@@ -6,11 +6,11 @@
 
 ## 效果对比
 
-左侧是原始照片，右侧是 `neil-quentin` 重构结果。示例展示了人物实拍保真、靶场结构二阶压缩、钴蓝平面背景、金黄标题和直接印在背景上的五行 credit。
+左侧是原始建筑照片，右侧是 `neil-quentin` 重构结果。示例展示了城市建筑轮廓压缩、钴蓝平面背景、金黄标题和旧刊物印刷磨损；公开示例不包含可识别的人物肖像。
 
 <p align="center">
-  <img src="examples/01-range-before.jpg" width="46%" alt="靶场人物原始照片">
-  <img src="examples/01-range-after.png" width="46%" alt="Neil Quentin 海报重构结果">
+  <img src="examples/01-architecture-before.jpg" width="46%" alt="城市建筑原始照片">
+  <img src="examples/01-architecture-after.png" width="46%" alt="Neil Quentin 城市建筑海报重构结果">
 </p>
 
 ## 特点
@@ -45,13 +45,13 @@ git clone https://github.com/Nealsun1993/neil-quentin.git \
 在 Codex 中附上一张照片，然后直接调用：
 
 ```text
-使用 $neil-quentin 把这张照片重构成 2:3 旧刊物海报，保留人物脸部和主要姿态。
+使用 $neil-quentin 把这张建筑照片重构成 2:3 旧刊物海报，保留主要楼体轮廓和空间关系。
 ```
 
 也可以指定标题、背景颜色或画面策略：
 
 ```text
-使用 $neil-quentin 处理这张图。标题用 NIGHT SHIFT，背景用钴蓝，保留人物实拍脸，设备压成两阶硬边结构。
+使用 $neil-quentin 处理这张图。标题用 NIGHT SHIFT，背景用钴蓝，建筑压成两至三阶硬边结构。
 ```
 
 没有指定标题时，skill 会创作一至三个词的原创短语；不会使用真实电影片名、演员、导演或制片厂名称。
@@ -63,8 +63,8 @@ neil-quentin/
 ├── SKILL.md                       # 核心决策、提示词编译与验收门
 ├── agents/openai.yaml             # Codex 中的显示信息与默认调用语句
 ├── examples/
-│   ├── 01-range-before.jpg        # 授权公开的原始示例
-│   └── 01-range-after.png         # Skill 重构结果
+│   ├── 01-architecture-before.jpg # 无人物肖像的建筑原始示例
+│   └── 01-architecture-after.png  # Skill 重构结果
 ├── LICENSE                        # MIT 许可证
 └── README.md                      # 安装、使用与案例说明
 ```
